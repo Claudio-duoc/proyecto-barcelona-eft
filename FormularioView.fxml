@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="cl.duoc.barcelona.controller.FormularioController"
+      spacing="10" prefWidth="450.0">
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <Label text="Registro / Edición de Refuerzo" styleClass="header-title" style="-fx-text-fill: #004D98;"/>
+
+    <GridPane hgap="10" vgap="10">
+        <Label text="Tipo Refuerzo:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+        <ComboBox fx:id="cmbTipo" onAction="#onCambioTipo" prefWidth="250" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+        <Label text="Código:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtCodigo" promptText="Ej: JUG001 / EQP12" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+        <Label text="Nombre:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtNombre" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+        <Label text="Costo Base (M€):" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtCostoBase" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+        <Label text="Prioridad:" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+        <ComboBox fx:id="cmbPrioridad" prefWidth="250" GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+
+        <Label text="Estado:" GridPane.rowIndex="5" GridPane.columnIndex="0"/>
+        <ComboBox fx:id="cmbEstado" prefWidth="250" GridPane.rowIndex="5" GridPane.columnIndex="1"/>
+
+        <Label text="Ventana Mercado:" GridPane.rowIndex="6" GridPane.columnIndex="0"/>
+        <ComboBox fx:id="cmbVentana" prefWidth="250" GridPane.rowIndex="6" GridPane.columnIndex="1"/>
+
+        <Label text="Posición (Fichaje):" GridPane.rowIndex="7" GridPane.columnIndex="0"/>
+        <ComboBox fx:id="cmbPosicion" prefWidth="250" GridPane.rowIndex="7" GridPane.columnIndex="1"/>
+
+        <Label text="Edad (Fichaje):" GridPane.rowIndex="8" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtEdad" GridPane.rowIndex="8" GridPane.columnIndex="1"/>
+
+        <Label text="Área (Equipamiento):" GridPane.rowIndex="9" GridPane.columnIndex="0"/>
+        <ComboBox fx:id="cmbArea" prefWidth="250" GridPane.rowIndex="9" GridPane.columnIndex="1"/>
+
+        <Label text="Unidades (Equip.):" GridPane.rowIndex="10" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtUnidades" GridPane.rowIndex="10" GridPane.columnIndex="1"/>
+
+        <Label text="Especialidad (Esp.):" GridPane.rowIndex="11" GridPane.columnIndex="0"/>
+        <ComboBox fx:id="cmbEspecialidad" prefWidth="250" GridPane.rowIndex="11" GridPane.columnIndex="1"/>
+
+        <Label text="Años Exp. (Esp.):" GridPane.rowIndex="12" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtExperiencia" GridPane.rowIndex="12" GridPane.columnIndex="1"/>
+    </GridPane>
+
+    <HBox spacing="10" alignment="CENTER_RIGHT">
+        <Button text="Cancelar" onAction="#cerrarVentana"/>
+        <Button text="Guardar" onAction="#guardar" styleClass="button-primary"/>
+    </HBox>
+</VBox>
